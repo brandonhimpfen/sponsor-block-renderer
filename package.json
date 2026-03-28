@@ -1,0 +1,35 @@
+{
+  "name": "sponsor-block-renderer",
+  "version": "0.1.0",
+  "description": "Render lightweight sponsor sections for websites, newsletters, and content workflows.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "sponsor",
+    "sponsorship",
+    "renderer",
+    "html",
+    "newsletter",
+    "publishing",
+    "utility"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brandonhimpfen/sponsor-block-renderer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brandonhimpfen/sponsor-block-renderer/issues"
+  },
+  "homepage": "https://github.com/brandonhimpfen/sponsor-block-renderer#readme",
+  "author": "Brandon Himpfen",
+  "license": "MIT"
+}
