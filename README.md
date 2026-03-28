@@ -1,0 +1,1 @@
+# sponsor-block-renderer
